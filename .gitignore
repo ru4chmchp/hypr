@@ -19,6 +19,7 @@ mpv/
 nemo/
 yay/
 xdg-desktop-portal
+chromium/
 
 # File
 *.ini
