@@ -8,3 +8,5 @@ Here are some details about my setup:
 + Shell: zsh
 + Widget: eww
 + File Manager: nemo
+
+<div align="center"> <img src="images/image-bf.png" alt="" width="1200"/> </div>
