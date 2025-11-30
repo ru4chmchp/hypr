@@ -8,7 +8,7 @@ pulse/
 systemd/
 google-chrome/
 ibus/
-enviroment.d/
+environment.d/
 go/ 
 fcitx/
 fcitx5/
