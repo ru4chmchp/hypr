@@ -16,3 +16,8 @@
 [submodule "slurp"]
         path = slurp
         url = https://github.com/emersion/slurp.git
+[submodule "eww"]
+        path = eww
+        url = https://github.com/elkowar/eww.git
+
+
