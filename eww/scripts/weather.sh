@@ -35,5 +35,5 @@ if [ -n "$data" ]; then
 
   echo "$emoji|${temp}°C|$desc"
 else
-  echo "none|N/A|Không có mạng"
+  echo "none|N/A|no network"
 fi
